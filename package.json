@@ -1,7 +1,7 @@
 {
   "name": "dge-event-site",
   "version": "1.0.0",
-  "description": "Delightful Gala Events Website",
+  "description": "Delightful Gala Events Website - Premium Event Planning",
   "type": "module",
   "scripts": {
     "dev": "vite",
@@ -16,5 +16,8 @@
   "devDependencies": {
     "@vitejs/plugin-react": "^4.2.1",
     "vite": "^5.0.8"
+  },
+  "engines": {
+    "node": "18.x || 20.x"
   }
 }
